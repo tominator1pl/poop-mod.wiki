@@ -7,6 +7,7 @@ Toilet:
 ![](http://i.imgur.com/B9G8TwI.png)
 
 Paper:
+
 ![](http://i.imgur.com/ViAyLLv.png)
 
 Poop on Paper:
